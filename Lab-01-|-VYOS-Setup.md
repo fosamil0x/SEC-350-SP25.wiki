@@ -2,7 +2,7 @@
 ## Basic Routing on FW01
 ***
 ### Work Summary
-This portion of the lab involved getting a firewall configured with three interfaces / network adapters. The point of this section of the lab was to join FW01’s three network interfaces to the appropriate networks and provide routing and NAT service to clients residing on those networks.
+This portion of the lab involved getting a firewall configured with three interfaces / network adapters. The point of this section of the lab was to join FW01’s three network interfaces to the appropriate networks and provide routing and NAT service to clients residing on those networks. This VM is running vyOS, which is a debian based open source network OS that can be used for things like routing, a firewall, and VPN. 
 
 ### Work Details
 
