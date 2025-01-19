@@ -22,7 +22,7 @@ To check if this worked, run `netstat -tupan | grep 514`. This command will disp
 
 * Lastly, we can test if this worked by running `tail -f /var/log/messages` on LOG01 and then running `logger -t test TESTFROMWEB01TOLOG01` on WEB01. At this point, the test message should be visible on the log server.
 
-*** Lessons Learned
+### Lessons Learned
 * Be sure that network adapters are configured properly and activated using `nmtui`. If for some reason your adapter disappears while you are actively configuring things, you can find the MAC address of the VMs NIC in vCenter by checking the network adapters details in the VMs settings. This happened to myself and multiple other students, so be on the lookout for it.
 
 * Restart services and firewall after making changes! If you don't, changes often will not go into effect.
