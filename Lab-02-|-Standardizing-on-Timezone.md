@@ -15,7 +15,7 @@ This short lab involved editing the config file for rsyslog to make better times
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/31544171-7248-4c42-aa81-1aae7cb0cf43" />
 <img width="1021" alt="image" src="https://github.com/user-attachments/assets/700fa2fb-9e80-426e-ac94-ec2cd324dd7b" />
 
-# Lastly, we can test that this works by running a log message by running the command `logger -t test timeonXXXXX`, where XXXXX is whatever machine you want to test. Following that, we can run `sudo cat /var/log/messages | grep timeonXXXXX` or `sudo cat /var/log/syslog | grep timeonXXXXX`. The file being concatenated depends on what OS you are on, as that will affect the default location for logs. After configuration changes, you should see a message with a full timestamp from your logger test. Making these configuration changes will enhance your logs by including full timestamps and providing further insight into what is happening in your environment.
+* Lastly, we can test that this works by running a log message by running the command `logger -t test timeonXXXXX`, where XXXXX is whatever machine you want to test. Following that, we can run `sudo cat /var/log/messages | grep timeonXXXXX` or `sudo cat /var/log/syslog | grep timeonXXXXX`. The file being concatenated depends on what OS you are on, as that will affect the default location for logs. After configuration changes, you should see a message with a full timestamp from your logger test. Making these configuration changes will enhance your logs by including full timestamps and providing further insight into what is happening in your environment.
 
 ### Lessons Learned
 * Restart services! Changes will not go into affect without restarting a service.
