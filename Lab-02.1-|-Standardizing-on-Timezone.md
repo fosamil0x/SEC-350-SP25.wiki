@@ -1,4 +1,4 @@
-# Lab 02 | Standardizing on Timezone
+# Lab 02.1 | Standardizing on Timezone
 ## Fixing Timezones on Web01, Log01, and RW01
 ### Work Summary
 This short lab involved editing the config file for rsyslog to make better timestamps on logs. The process was fairly simple, but it did vary slightly between operating systems. 
