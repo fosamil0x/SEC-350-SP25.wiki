@@ -38,5 +38,3 @@ This lab involved editing the config file for rsyslog to make better logs on log
 * Check ALL config files that you have made when errors occur. I had an extra character in the /etc/rsyslog.d/sec350-client.conf file on web01. This prevented UDP traffic from reaching log01 and made the new file on log01 in /etc/rsyslog.d useless. After updating the config file on web01 and restarting rsyslog, things worked properly.
 
 * Using yum may not work on some servers/OS's that are older. log01 did not have tree installed by default, and the heart of the issue was in the config file for yum. If you have to update the config file for yum in order to install a service or command, start [here](https://www.tecmint.com/fix-cannot-find-a-valid-baseurl-for-repo/) from the section that covers Internet and DNS working properly, but yum still failing.
-
-* Be patient. Things are likely
