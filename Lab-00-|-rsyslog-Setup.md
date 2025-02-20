@@ -1,4 +1,4 @@
-# Lab 01 | syslog Setup
+# Lab 00 | syslog Setup
 ## Log server on LOG01 and log client on WEB01
 ***
 ### Work Summary
